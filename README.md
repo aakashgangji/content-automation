@@ -4,12 +4,12 @@ A complete marketing automation tool that uses the Groq API to generate social m
 
 ## Features
 
-- 🤖 **AI Content Generation**: Generate engaging social media content using Groq's fast AI models
-- 📅 **Content Scheduling**: Schedule posts for automatic publishing
-- 🔐 **User Authentication**: Secure JWT-based authentication system
-- 📱 **Modern UI**: Clean, responsive interface built with Next.js and Tailwind CSS
-- 🚀 **Real-time Updates**: Live content management and status tracking
-- 🐳 **Containerized**: Fully containerized with Docker for easy deployment
+- **AI Content Generation**: Generate engaging social media content using Groq's fast AI models
+- **Content Scheduling**: Schedule posts for automatic publishing
+- **User Authentication**: Secure JWT-based authentication system
+- **Modern UI**: Clean, responsive interface built with Next.js and Tailwind CSS
+- **Real-time Updates**: Live content management and status tracking
+- **Containerized**: Fully containerized with Docker for easy deployment
 
 ## Tech Stack
 
